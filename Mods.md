@@ -6,7 +6,7 @@ All mods will have something like this at the top of their entry.
 
 2. This is the path the mod is being written to.
 
-3. The "Assign From Search" button copies the item you have selected in the search section to the left (not shown). It will automatically fill in the path in 2) and set up some information to "fill out" the mod.
+3. The "Assign From Search" button copies the item you have selected in the search section to the left (not shown). It will automatically fill in the path in 2) and set up some information to "fill out" the mod. This is specific to each type of mod, for example, models get "groups" assigned a material.
 
 4. Completely remove the file.
 Caution: There is currently no "Undo" button.
