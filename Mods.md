@@ -2,7 +2,8 @@
 ![Mods Header](https://user-images.githubusercontent.com/114926302/211702620-02a2a551-f342-4a85-806b-15b335f057e3.png)
 
 All mods will have something like this at the top of their entry.
-1. This can be considered the "name" of the mod. If it's vanilla, like in the picture, it tells you the path and the name of the item. If it was imported raw, it'll show the path on your computer to the thing being imported. If it was a ttmp2, I tried to be as descriptive but also succinct in where it was coming from. Regardless, you can edit it if it makes identifying it easier. Just note that this is not saved anywhere else and once you export it, it'll be gone.
+1. This can be considered the "name" of the mod. If it's vanilla, like in the picture, it tells you the path and the name of the item. If it was imported raw, it'll show the path on your computer to the thing being imported. If it was a ttmp2, I tried to be as descriptive but also succinct in where it was coming from.  
+Regardless, you can change it if it makes identifying the mod easier. Just note that this is not saved anywhere else and once you export it, it'll be gone.
 
 2. This is the path the mod is being written to.
 
@@ -43,7 +44,7 @@ There are "Presets" which will include the attributes of the original model and 
 4. The "Standard" tab (should) contain the attributes that are commonly associated with the equipment slot you have. So, as this is for the Abes Jacket, a piece of equipment for the body, it has wrist, neck, elbow, and "body variant parts." You can drag and drop these into the second column to assign them to specific parts.
 Note that this (currently) does not include all of the attributes for each equipment slot. This should change in the future.
 
-5. You can press "Copy" to copy into the second column. The "Part #" will be assigned to the identical one in the second column, if it exists. For example, pressing Copy on the very top entry would copy the elbow attribute into part 1 and wrist attribute into part 2, skipping part 0 (well, technically, it won't copy it because I prevented duplicate attributes, but regardless...)
+5. You can press "Copy" to copy into the second column. The "Part #" will be assigned to the identical one in the second column, if it exists. For example, pressing Copy on the very top entry would copy the elbow attribute into part 1 and wrist attribute into part 2, skipping part 0 (well, technically, it won't copy it because I prevented duplicate attributes, but regardless...)  
 You can also drag individual attributes into the second column and drop them over the part you wish to assign it to. For example, mouse over and left-click the box with "atr_ude (Elbow)", drag it over the "Part 0" in the middle column, and drop it, so Part 0 will be assigned the "elbow" attribute. Note that the part in parenthesis is just to better identify what the attribute is. Only the "atr_ude" part gets copied.
 
 ## Materials
