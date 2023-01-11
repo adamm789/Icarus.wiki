@@ -2,7 +2,7 @@
 ![Mods Header](https://user-images.githubusercontent.com/114926302/211702620-02a2a551-f342-4a85-806b-15b335f057e3.png)
 
 All mods will have something like this at the top of their entry.
-1. This can be considered the "name" of the mod. If it's vanilla, like in the picture, it tells you the path and the name of the item. If it was imported raw, it'll show the path on your computer to the thing being imported. If it was a ttmp2, I tried to be as descriptive but also succinct in where it was coming from. Regardless, you can edit. Just note that this is not saved anywhere else and once you export it, it'll be gone.
+1. This can be considered the "name" of the mod. If it's vanilla, like in the picture, it tells you the path and the name of the item. If it was imported raw, it'll show the path on your computer to the thing being imported. If it was a ttmp2, I tried to be as descriptive but also succinct in where it was coming from. Regardless, you can edit it if it makes identifying it easier. Just note that this is not saved anywhere else and once you export it, it'll be gone.
 
 2. This is the path the mod is being written to.
 
